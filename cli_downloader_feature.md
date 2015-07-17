@@ -12,7 +12,7 @@ bin/conductor downloader --job_id 00001 --task_id 000
 ```
 will download generated files only for task 000 of job 00001. 
 ```
-bin/conductor downloader --job_id 00001 --output_path /home/beeker/test_download
+bin/conductor downloader --job_id 00001 --output /home/beeker/test_download
 ```
 will redirect the files to download to a different area.
 
