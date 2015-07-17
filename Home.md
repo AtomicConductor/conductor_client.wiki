@@ -11,4 +11,4 @@ Welcome! Here you will find documentation on various features, release notes, an
 **Features**  
 [Custom plugin support](plugin_feature)  
 [Custom environment variables](custom_envir_feature)  
-[Command-line downloader](../cli_downloader_feature)
+[Command-line downloader](cli_downloader_feature)
